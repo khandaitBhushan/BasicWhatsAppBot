@@ -2,6 +2,10 @@
 
 A complete WhatsApp chatbot backend simulation built with **Java / Spring Boot** paired with a dynamic vanilla **HTML/CSS/JS** frontend UI. 
 
+## 🌐 Live Demos
+- **Live Frontend UI**: (Standing by for your GitHub Pages Link!)
+- **Live Backend API**: [https://whatsapp-bot-backend-fiuf.onrender.com/webhook](https://whatsapp-bot-backend-fiuf.onrender.com/webhook)
+
 ## Features
 - **Spring Boot Backend**: A REST API `/webhook` endpoint to receive POST requests and simulate WhatsApp interactions.
 - **Interactive Conversational Flow**: The bot understands greetings, handles fallback queries, and provides a menu for details like Services and Pricing.

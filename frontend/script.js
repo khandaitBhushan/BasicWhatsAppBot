@@ -2,8 +2,8 @@ const chatForm = document.getElementById('chat-form');
 const messageInput = document.getElementById('message-input');
 const chatBody = document.getElementById('chat-body');
 
-// Local backend URL for testing
-const BACKEND_URL = 'http://localhost:8080/webhook';
+// Live Backend URL deployed on Render
+const BACKEND_URL = 'https://whatsapp-bot-backend-fiuf.onrender.com/webhook';
 
 chatForm.addEventListener('submit', async (e) => {
     e.preventDefault();
