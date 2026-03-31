@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Chatbot Backend Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div class="chat-window">
+            <header class="chat-header">
+                <div class="profile-pic">
+                    <img src="https://ui-avatars.com/api/?name=Chatbot&background=128C7E&color=fff&rounded=true" alt="Chatbot">
+                </div>
+                <div class="chat-info">
+                    <h2>Chatbot Simulation</h2>
+                    <p>Online</p>
+                </div>
+            </header>
+            
+            <main class="chat-body" id="chat-body">
+                <div class="message bot-message">
+                    <p>Welcome! Try sending some messages like "Hi", "help", "price", or any random text to test the capabilities.</p>
+                </div>
+            </main>
+
+            <footer class="chat-footer">
+                <form id="chat-form">
+                    <input type="text" id="message-input" placeholder="Type a message" autocomplete="off" required>
+                    <button type="submit" class="send-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                        </svg>
+                    </button>
+                </form>
+            </footer>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
