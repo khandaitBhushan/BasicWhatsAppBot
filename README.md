@@ -3,7 +3,7 @@
 A complete WhatsApp chatbot backend simulation built with **Java / Spring Boot** paired with a dynamic vanilla **HTML/CSS/JS** frontend UI. 
 
 ## 🌐 Live Demos
-- **Live Frontend UI**: (Standing by for your GitHub Pages Link!)
+- **Live Frontend UI**: [https://khandaitbhushan.github.io/BasicWhatsAppBot/frontend/](https://khandaitbhushan.github.io/BasicWhatsAppBot/frontend/)
 - **Live Backend API**: [https://whatsapp-bot-backend-fiuf.onrender.com/webhook](https://whatsapp-bot-backend-fiuf.onrender.com/webhook)
 
 ## Features
